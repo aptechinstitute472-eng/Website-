@@ -1,0 +1,6 @@
+{
+  "name": "NetPulse Lab",
+  "description": "Full-stack internet speed test, ISP telemetry, automated issue diagnostics, router placement simulator, cable vs fiber vs wireless optimizer, and local free/paid internet finder.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
